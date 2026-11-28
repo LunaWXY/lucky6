@@ -23,5 +23,27 @@ input.onGesture(Gesture.Shake, function () {
     } else {
         basic.showNumber(roll)
         music.play(music.builtinPlayableSoundEffect(soundExpression.sad), music.PlaybackMode.UntilDone)
+        basic.showIcon(IconNames.Tortoise)
     }
+    basic.showLeds(`
+        . # # # .
+        . # # # .
+        . # # # .
+        . # . # .
+        . . # . .
+        `)
+    basic.showLeds(`
+        . . . . .
+        . . . . .
+        . . . . .
+        . . . . .
+        . . . . .
+        `)
+    basic.showLeds(`
+        . # # # #
+        . # # # #
+        . # # # #
+        . # # # .
+        . # # . .
+        `)
 })
